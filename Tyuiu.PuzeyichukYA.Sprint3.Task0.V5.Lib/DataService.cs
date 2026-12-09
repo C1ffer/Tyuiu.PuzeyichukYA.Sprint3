@@ -10,7 +10,7 @@ namespace Tyuiu.PuzeyichukYA.Sprint3.Task0.V5.Lib
             {
                 s += Math.Pow(1 / Math.Sin(k), 2);
             }
-            return s;
+            return Math.Round(s, 3);
         }
     }
 }
