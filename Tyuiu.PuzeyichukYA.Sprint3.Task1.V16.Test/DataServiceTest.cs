@@ -10,7 +10,7 @@ namespace Tyuiu.PuzeyichukYA.Sprint3.Task1.V16.Test
         {
             DataService ds = new DataService();
             double res = ds.GetSumSeries(0.7, 1, 15);
-            double wait = 1.948;
+            double wait = 15.948;
             Assert.AreEqual(wait, res);
         }
     }

@@ -9,10 +9,9 @@ namespace Tyuiu.PuzeyichukYA.Sprint3.Task1.V16.Lib
             int i = startValue;
             while (i <= stopValue)
             {
-                s += value * value * Math.Sin(i);
+                s += value * value * Math.Sin(i) + 1;
                 i++;
             }
-            s += 1;
             return Math.Round(s, 3);
         }
     }
