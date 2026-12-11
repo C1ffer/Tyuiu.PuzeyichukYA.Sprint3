@@ -11,11 +11,12 @@ namespace Tyuiu.PuzeyichukYA.Sprint3.Task5.V14.Lib
             {
                 for (int k = startValue2; k <= stopValue2; k++)
                 {
-                    sum += Math.Sin(x) + 2.0 / k;
+                    sum += Math.Sin(x) + 2 / k;
                 }
             }
 
-            return sum;
+
+            return Math.Round(sum, 3);
         }
     }
 }
