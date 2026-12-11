@@ -1,4 +1,6 @@
-﻿namespace Tyuiu.PuzeyichukYA.Sprint3.Task1.V16
+﻿using Tyuiu.PuzeyichukYA.Sprint3.Task1.V16.Lib;
+
+namespace Tyuiu.PuzeyichukYA.Sprint3.Task1.V16
 {
     internal class Program
     {
